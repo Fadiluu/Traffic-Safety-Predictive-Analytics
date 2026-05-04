@@ -1,0 +1,16 @@
+# Data (downloaded automatically via wget)
+*.csv
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark logs
+derby.log
+metastore_db/
+spark-warehouse/
+
+# OS
+.DS_Store
